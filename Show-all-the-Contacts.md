@@ -29,11 +29,10 @@ The user initiates the request to see all the contacts. The System shows the con
 * The user indicates the he wants to see all the contacts of the cafe.
   
 **Basic flow:**
-1. The user initiates the request to see all the contacts. 
-2. The System shows the contacts avaiable (email, phone number, adress). 
+1. The System shows the contacts avaiable (email, phone number, adress). 
 
 **Extensions:**
 * *a. The user cancels the operation:
  1. The use case ends.
 
-* 2a. If possible, the system also shows a map pointing the location of the cafe.
+* 1a. If possible, the system also shows a map pointing the location of the cafe.
