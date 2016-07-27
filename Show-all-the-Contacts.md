@@ -14,19 +14,19 @@ The user initiates the request to see all the contacts. The System shows the con
 * The user wants to know how to communicate with the cafe.
 
 **Postconditions**
--
+* -
 
 **Minimal Guarantees:**
-*The user is able to contact the cafe.
+* The user is able to contact the cafe.
 
 **Success Guarantees:**
--
+* -
 
 **Preconditions:**
-*The cafe manager has added the contacts.
+* The cafe manager has added the contacts.
 
 **Triggers:**
-*The user indicates the he wants to see all the contacts of the cafe.
+* The user indicates the he wants to see all the contacts of the cafe.
   
 **Basic flow:**
 1. The user initiates the request to see all the contacts. 
