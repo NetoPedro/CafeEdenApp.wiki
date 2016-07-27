@@ -16,10 +16,15 @@ The user wanna send his opinion and every pertinent information to the admins.
 Postconditions
 
 Minimal Guarantees:
+
 Success Guarantees:
+
 An emails as been sent by the system , to the Admins.
+
 Preconditions:
+
 Triggers:
+
 The user indicates his will of send an email to Admins.
 Basic flow:
 
@@ -34,5 +39,5 @@ Extensions:
  *a. The user cancels the operation:
  1.The use case ends.
 
- 3.The inserted info isn't valid:
+ 3a.The inserted info isn't valid:
  The system allows the user to change the info.
