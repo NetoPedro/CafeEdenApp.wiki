@@ -1,1 +1,4 @@
-//Missing Content
+This project consists in a mobile application for a restaurant/cafe/snack-bar. The most important thing is show all the elements of the restaurant/cafe/snack-bar, almost like an WebSite. In second place we pretend to create some interaction with the user , for example the capability of directly contact the admins or the capability of the of the application to send notifications of events. In the event's group we will have at the beginning some promotions and thing like that. The application should have one section with all the pictures and the user should be able to apply some filters to that collection of pictures (e.g. date filters). The user should also be able to see a list of foods and their description.
+Isn't needed any kind of registration, everyone should be able to use the app. 
+The user interface of the application should be simple and intuitive. The applications should allow to choose between Portuguese and English (Any other language are just optional for the developer). SOLID and GRASP principles should be used to achieve a great level of maintainability. 
+  
