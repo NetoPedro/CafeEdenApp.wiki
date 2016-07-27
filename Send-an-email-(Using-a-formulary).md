@@ -6,7 +6,7 @@
 **Level:** 
 * Regular User.
 
-**Brief: **
+**Brief:**
 
 The user initiates the process to send an email. The System shows a formulary and requires some info (e.g. Email , Content ). The user inserts the info. The system validates and send the email.
 
