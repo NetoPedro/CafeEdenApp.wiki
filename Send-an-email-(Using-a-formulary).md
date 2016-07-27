@@ -8,6 +8,10 @@ Brief:
 
 The user initiates the process to send an email. The System shows a formulary and requires some info (e.g. Email , Content ). The user inserts the info. The system validates and send the email.
 
+Stakeholders: 
+
+The admins wanna know the opinion and every pertinent information from the user.
+The user wanna send his opinion and every pertinent information to the admins.
 
 Postconditions
 
