@@ -8,7 +8,7 @@
 
 **Brief:**
 
-The user indicates his will to apply a filter. The System shows all the existing filters. The user one or more filters. The system apply the filters an show a updated gallery.
+The user indicates his will to apply a filter. The System shows all the existing filters. The user selects one or more filters. The system apply the filters an show a updated gallery.
 
 **Stakeholders:** 
 
