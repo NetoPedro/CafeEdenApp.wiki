@@ -1,4 +1,4 @@
-* Show all the app images (Some kind of gallery)
+* [Show all the app images (Some kind of gallery)](https://github.com/NetoPedro/CafeEdenApp/wiki/Show-all-the-app-images-(Some-kind-of-gallery))
 * [Apply filters to the gallery](https://github.com/NetoPedro/CafeEdenApp/wiki/Apply-filters-to-the-gallery) 
 * Show some lunch options and respective description 
 * [Show events (e.g. Promotions)](https://github.com/NetoPedro/CafeEdenApp/wiki/Show-Events)
