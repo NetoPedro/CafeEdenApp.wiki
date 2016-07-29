@@ -5,4 +5,4 @@
 * [Show all the Contacts](https://github.com/NetoPedro/CafeEdenApp/wiki/Show-all-the-Contacts)
 * [Send an email (Using a formulary)](https://github.com/NetoPedro/CafeEdenApp/wiki/Send-an-email-(Using-a-formulary))
 * [Subscribe to receive informative emails](https://github.com/NetoPedro/CafeEdenApp/wiki/Subscribe-to-receive-informative-emails)
-* Send event's notification
+* [Send event's notification](https://github.com/NetoPedro/CafeEdenApp/wiki/Send-event's-notification)
