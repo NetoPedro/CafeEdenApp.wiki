@@ -1,5 +1,5 @@
 * Show all the app images (Some kind of gallery)
-* Apply filters to the gallery 
+* [Apply filters to the gallery](https://github.com/NetoPedro/CafeEdenApp/wiki/Apply-filters-to-the-gallery) 
 * Show some lunch options and respective description 
 * [Show events (e.g. Promotions)](https://github.com/NetoPedro/CafeEdenApp/wiki/Show-Events)
 * [Show all the Contacts](https://github.com/NetoPedro/CafeEdenApp/wiki/Show-all-the-Contacts)
